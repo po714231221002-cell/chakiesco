@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chakies.Co — Cookies & Treats</title>
+  <meta name="description" content="Chakies.Co - Homemade cookies, freshly baked with love.">
+  <style>
+    :root{
+      --bg:#fff7fb; /* very light pink */
+      --accent:#f7c6d1; /* pastel pink */
+      --muted:#8a6b72;
+      --card:#ffffff;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#3b2b2f;line-height:1.45}
+    header{background:linear-gradient(90deg, rgba(247,198,209,0.18), rgba(255,255,255,0.0));padding:36px 20px;border-bottom:1px solid rgba(0,0,0,0.04)}
+    .container{max-width:1000px;margin:0 auto}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:72px;height:72px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ffdfe6);box-shadow:0 6px 18px rgba(199,142,154,0.12)}
+    .logo h1{margin:0;font-size:22px;letter-spacing:0.6px}
+    .tag{font-size:14px;color:var(--muted)}
+    .hero{display:flex;gap:24px;align-items:center;justify-content:space-between;margin-top:18px}
+    .hero .left{flex:1}
+    .hero h2{margin:0 0 8px 0;font-size:30px}
+    .hero p{margin:0 0 16px;color:#5a4348}
+    .cta{display:inline-block;background:var(--accent);color:#3b2b2f;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:600;box-shadow:0 8px 20px rgba(247,198,209,0.22)}
+    .contact-short{display:flex;gap:10px;align-items:center;margin-top:10px}
+    .contact-short a{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;text-decoration:none;background:rgba(255,255,255,0.9);box-shadow:0 6px 14px rgba(0,0,0,0.06)}
+    nav{margin-top:18px;display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    main{padding:28px 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--card);border-radius:var(--radius);padding:14px;box-shadow:0 8px 24px rgba(113,74,83,0.06);overflow:hidden}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .card h3{margin:12px 0 6px 0;font-size:18px}
+    .price{font-weight:700;color:#6b2f2f}
+    .desc{font-size:14px;color:var(--muted);margin-bottom:8px}
+    .row{display:flex;gap:10px;align-items:center}
+    footer{padding:24px 20px;background:transparent;border-top:1px dashed rgba(0,0,0,0.04)}
+    .footer-inner{display:flex;flex-direction:column;gap:12px;align-items:center}
+    .socials{display:flex;gap:10px}
+    .pill{background:linear-gradient(90deg, rgba(247,198,209,0.14), rgba(255,255,255,0.6));padding:8px 12px;border-radius:999px}
+    /* responsive */
+    @media(min-width:880px){
+      .hero{gap:48px}
+      .hero h2{font-size:36px}
+      .footer-inner{flex-direction:row;justify-content:space-between}
+    }
+    /* small quick form */
+    .order-btn{display:inline-block;padding:8px 12px;border-radius:10px;background:#fff;color:#3b2b2f;text-decoration:none;border:1px solid rgba(0,0,0,0.04)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo"><strong style="font-size:20px">C</strong></div>
+        <div>
+          <h1 style="margin:0">Chakies.Co</h1>
+          <div class="tag">Cookies homemade • Fresh daily • Made with love</div>
+        </div>
+      </div>
+      <div class="hero">
+        <div class="left">
+          <h2>Cookies lezat — langsung dari oven ke tanganmu</h2>
+          <p>Nikmati varian cookies kami: The OG cookies, Cheesy red velvet, Birthday cookies, dan Pinkberry marshmallow. Cocok untuk kado, camilan, atau acara spesial.</p>
+          <a class="cta" href="https://wa.me/62811346469556?text=Halo%20Chakies.Co%2C%20saya%20ingin%20memesan%20cookies">Pesan via WhatsApp</a>
+          <div class="contact-short" style="margin-top:12px">
+            <a href="https://wa.me/6281346469556" target="_blank">📱 WhatsApp</a>
+            <a href="https://www.instagram.com/Chakies.Co" target="_blank">📸 Instagram</a>
+            <a class="pill">🏠 Alamat: Jl. Yos Sudarso Gg. Reformasi No. 6</a>
+          </div>
+        </div>
+        <div style="width:260px;display:none;">
+          <!-- optional image block -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2 style="margin-top:6px">Menu Pilihan</h2>
+      <p style="color:var(--muted);margin-top:6px">Semua produk dikemas rapi. Klik tombol pesan untuk menghubungi kami langsung.</p>
+
+      <div class="grid" style="margin-top:14px">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="https://source.unsplash.com/featured/?The%20OG%20Cookies" alt="The OG Cookies">
+          <h3>The OG Cookies</h3>
+          <div class="desc">Klasik, renyah di pinggir, lembut di tengah, potongan cokelat besar.</div>
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div class="price">Rp 5.000 / pack</div>
+            <a class="order-btn" href="https://wa.me/6281346469556?text=Pesan%20The%20OG%20Cookies">Pesan</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="https://source.unsplash.com/featured/?Cheesy%20Red%20Velvet" alt="Cheesy Red Velvet">
+          <h3>Cheesy Red Velvet</h3>
+          <div class="desc">Cookies lembut dengan isian keju, cocok untuk pecinta ngeju.</div>
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div class="price">Rp 5.000 / pack</div>
+            <a class="order-btn" href="https://wa.me/6281346469556?text=Pesan%20Cheesy%20Red%20Velvet">Pesan</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="https://source.unsplash.com/featured/?Birthday%20Cookies" alt="Birthday Cookies">
+          <h3>Birthday Cookies</h3>
+          <div class="desc">.</div>
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div class="price">Rp 5.000 / pack</div>
+            <a class="order-btn" href="https://wa.me/6281346469556?text=Pesan%20Birthday%20Cookies">Pesan</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="https://source.unsplash.com/featured/?Pinkberry%20Marshmallow" alt="Pinkberry Marshmallow">
+          <h3>Pinkberry Marshmallow</h3>
+          <div class="desc">.</div>
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div class="price">Rp 5.000 / pack</div>
+            <a class="order-btn" href="https://wa.me/6281346469556?text=Pesan%20Pinkberry%20Marshmallow">Pesan</a>
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+
+    <section style="margin-top:26px">
+      <h2>Detail & Cara Pesan</h2>
+      <ul style="color:var(--muted)">
+        <li>Pembayaran: Cash / Transfer</li>
+        <li>Pengiriman: JNE / SiCepat / Kurir lokal (biaya ditentukan sesuai alamat)</li>
+        <li>Pengambilan: Bisa ambil langsung</li>
+      </ul>
+
+      <div style="margin-top:12px;display:grid;grid-template-columns:1fr;gap:12px">
+        <div class="card">
+          <h3>Hubungi Kami</h3>
+          <p class="desc">Nomor WA (utama): <strong>0813-4646-9556</strong></p>
+          <p class="desc">Instagram: <a href="https://www.instagram.com/Chakies.Co" target="_blank">@Chakies.Co</a></p>
+          <p class="desc">Alamat: Jl. Yos Sudarso Gg. Reformasi No. 4</p>
+          <p class="desc">Jam Operasional: Open Pre Order</p>
+          <a class="cta" href="https://wa.me/6281346469556?text=Halo%20Chakies.Co%2C%20saya%20ingin%20menanyakan%20produk">Hubungi via WhatsApp</a>
+        </div>
+
+        <div class="card">
+          <h3>Form Pesan Cepat</h3>
+          <form onsubmit="submitQuickOrder(event)">
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <input required name="name" placeholder="Nama" style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)">
+              <input required name="phone" placeholder="Nomor WA" style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)">
+            </div>
+            <input required name="order" placeholder="Pesanan (contoh: 2 pack Classic)" style="width:100%;margin-top:8px;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)">
+            <textarea name="note" placeholder="Catatan (alamat / waktu)" style="width:100%;margin-top:8px;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)"></textarea>
+            <div style="margin-top:8px">
+              <button type="submit" class="cta" style="border:none">Kirim Pesanan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Chakies.Co</strong>
+        <div style="color:var(--muted)">Handmade cookies • Fresh daily</div>
+      </div>
+      <div class="socials">
+        <a href="https://wa.me/6281346469556" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/Chakies.Co" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function submitQuickOrder(e){
+      e.preventDefault();
+      const f = e.target;
+      const name = encodeURIComponent(f.name.value.trim());
+      const phone = encodeURIComponent(f.phone.value.trim());
+      const order = encodeURIComponent(f.order.value.trim());
+      const note = encodeURIComponent(f.note.value.trim());
+      const wa = `https://wa.me/6281346469556?text=Halo%20Chakies.Co%2C%20saya%20${name}%20(${phone})%20ingin%20memesan%3A%20${order}%2E%20${note}`;
+      window.open(wa, '_blank');
+    }
+  </script>
+</body>
+</html>
